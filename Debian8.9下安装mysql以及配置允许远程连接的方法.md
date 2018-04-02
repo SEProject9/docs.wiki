@@ -52,3 +52,6 @@ iptables -A OUTPUT -p tcp --sport 3306 -j ACCEPT
 ```
 iptables -L -n
 ```
+
+### 重启服务器
+可选重启服务器
