@@ -2,6 +2,7 @@
 
 ## 文档
 [需求规格说明书](https://github.com/SEProject9/docs/wiki/%E9%9C%80%E6%B1%82%E6%96%87%E6%A1%A3%E8%AF%B4%E6%98%8E%E4%B9%A6)
+[软件架构设计说明书](https://github.com/SEProject9/docs/blob/master/%E8%BD%AF%E4%BB%B6%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E%E4%B9%A6v2.pdf)
 
 
 ## 环境配置
