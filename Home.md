@@ -11,4 +11,4 @@
 
 [python3环境配置](https://github.com/SEProject9/docs/wiki/Debian8.9%E4%B8%8B%E9%85%8D%E7%BD%AEpython3%E7%8E%AF%E5%A2%83)
 
-[部署JavaWeb](https://github.com/SEProject9/docs/wiki/Debian8.9%E9%83%A8%E7%BD%B2JavaWeb%E9%A1%B9%E7%9B%AE)
+[部署JavaWeb项目](https://github.com/SEProject9/docs/wiki/Debian8.9%E9%83%A8%E7%BD%B2JavaWeb%E9%A1%B9%E7%9B%AE)
