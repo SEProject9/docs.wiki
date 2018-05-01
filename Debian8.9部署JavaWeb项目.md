@@ -58,6 +58,14 @@ cd apache-tomcat-9.0.7/bin
 ./startup.sh
 ```
 
+# 部署Java Web项目
+
+打包得到*.war包,上传到服务器:
+```
+scp *.war root@47.106.137.93:/home/admin/apache-tomcat-9.0.6/webapps
+```
+
+
 # Enjoy
 
 
