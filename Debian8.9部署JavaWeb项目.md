@@ -7,7 +7,7 @@
 ## 下载完成后,将本地的jdk发送到服务器端的指定目录下:
 
 ```
-scp jdk-8u171-linux-x64.rpm remote_username@remote_ip:remote_folder
+scp jdk-8u171-linux-x64.tar.gz remote_username@remote_ip:remote_folder
 ```
 
 ## 服务器端,解压缩tar.gz文件:
@@ -48,7 +48,7 @@ wget http://mirror.bit.edu.cn/apache/tomcat/tomcat-9/v9.0.7/bin/apache-tomcat-9.
 ## 解压
 
 ```
-tar -zxvf Apache-Tomcat9.tar.gz
+tar -zxvf apache-tomcat-9.0.7.tar.gz
 ```
 
 ## 启动tomcat
